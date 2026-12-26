@@ -1,1 +1,0 @@
-# SabrinaAuliaHafazah3C_Remedial-algoritma
